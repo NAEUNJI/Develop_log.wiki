@@ -3,9 +3,11 @@
 ***
 
 > ## 1. HTML 이란?
-**HTML**
+`HTML`
 
 : **H**yper **T**ext **M**arkup **L**anguage
+
+_“WEB을 만드는 뼈대 역할”_
 
 ***
 
