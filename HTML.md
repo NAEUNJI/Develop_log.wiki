@@ -43,9 +43,15 @@ ex)
 
 ex)
 
-![](https://github.com/NAEUNJI/IMG_public/blob/HTML/HTML%20태그%20body.png?raw=true)
+![](https://github.com/NAEUNJI/IMG_public/blob/b05a0870e81310b40b786599fcc87a75b22759f6/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20body.png)
 
 > > ### ② `<p>`
+본문 내용
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/a1a7a59abad2bd3aaf64d5e22a60aa1dc28efdc5/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20p.png)
+
 > > ### ③ `<h1> ~ <h6>`
 > > ### ④ `<div>`
 > > ### ⑤ `<span>`
