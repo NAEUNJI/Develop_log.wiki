@@ -43,7 +43,7 @@ ex)
 
 ex)
 
-
+![](https://github.com/NAEUNJI/IMG_public/blob/HTML/HTML%20태그%20body.png?raw=true)
 
 > > ### ② `<p>`
 > > ### ③ `<h1> ~ <h6>`
