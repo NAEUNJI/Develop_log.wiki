@@ -63,6 +63,14 @@ ex)
 
 ![](https://github.com/NAEUNJI/IMG_public/blob/1796b020b889499c68b8f4b99eecf565b04157aa/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20h1~h6.png)
 > > ### ④ `<div>`
+
+**그룹화**
+
+_"영역으로 묶을 때 사용하는 것"_
+
+ex)
+
+
 > > ### ⑤ `<span>`
 > > ### ⑥ `<br>`
 > > ### ⑦ `<id="고유 값">`
