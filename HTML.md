@@ -39,20 +39,29 @@ ex)
 
 > ## 4. HTML 태그
 > > ### ① `<body>`
-뼈대
+**뼈대**
 
 ex)
 
 ![](https://github.com/NAEUNJI/IMG_public/blob/b05a0870e81310b40b786599fcc87a75b22759f6/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20body.png)
 
 > > ### ② `<p>`
-본문 내용
+**본문 내용**
 
 ex)
 
 ![](https://github.com/NAEUNJI/IMG_public/blob/a1a7a59abad2bd3aaf64d5e22a60aa1dc28efdc5/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20p.png)
 
 > > ### ③ `<h1> ~ <h6>`
+**제목, 헤드 라인**
+
+_"`<h1>` 이 가장 큰 것"_
+
+_"`<h6>` 이 가장 작은 것"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/1796b020b889499c68b8f4b99eecf565b04157aa/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20h1~h6.png)
 > > ### ④ `<div>`
 > > ### ⑤ `<span>`
 > > ### ⑥ `<br>`
