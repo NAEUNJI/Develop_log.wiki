@@ -105,6 +105,17 @@ ex)
 
 
 > > ### ⑩ `<ul>`, `<li>`
+**글머리 기호**
+
+_"`<ul>` 이 글머리 기호 서두를 여는 것"_
+
+_"`<li>` 이 글머리 기호 각 항목을 표시하는 것"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/568ec3ff41ecb64288186d0e6e71afd09073361d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ul,%20li%20(1).png)
+![](https://github.com/NAEUNJI/IMG_public/blob/568ec3ff41ecb64288186d0e6e71afd09073361d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ul,%20li%20(2).png)
+
 > > ### ⑩ `<ol>`, `<li>`
 > > ### ⑫ `<img>`
 `<img src="이미지 주소.jpg" alt="이미지 설명">`
