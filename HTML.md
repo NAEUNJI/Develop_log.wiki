@@ -117,6 +117,20 @@ ex)
 ![](https://github.com/NAEUNJI/IMG_public/blob/568ec3ff41ecb64288186d0e6e71afd09073361d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ul,%20li%20(2).png)
 
 > > ### ⑩ `<ol>`, `<li>`
+**글머리 숫자**
+
+_"글머리 기호와는 다르게 순위를 매길 때 사용"_
+
+_"`<ol>` 이 글머리 숫자 서두를 여는 것"_
+
+_"`<li>` 이 글머리 숫자 각 항목을 표시하는 것"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/7db31fbad26fe8be8e68df07e599ecedee4333d8/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ol,%20li%20(1).png)
+![](https://github.com/NAEUNJI/IMG_public/blob/cb9d94dd9b342ed69a33d9f9ad0e6648228c90d3/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ol,%20li%20(2).png)
+
+
 > > ### ⑫ `<img>`
 `<img src="이미지 주소.jpg" alt="이미지 설명">`
 
