@@ -61,7 +61,7 @@ _"`<h6>` 이 가장 작은 것"_
 
 ex)
 
-![](https://github.com/NAEUNJI/IMG_public/blob/1796b020b889499c68b8f4b99eecf565b04157aa/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20h1~h6.png)
+![](https://github.com/NAEUNJI/IMG_public/blob/e531db70842e8130710eb7cb866c345d4c606a34/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20h1~h6.png)
 > > ### ④ `<div>`
 
 **그룹화**
