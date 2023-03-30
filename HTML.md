@@ -73,9 +73,30 @@ ex)
 
 > > ### ⑤ `<span>`
 > > ### ⑥ `<br>`
-> > ### ⑦ `<id="고유 값">`
+> > ### ⑦ `id="고유 값"`
+**이름**
+
+_"고유 값으로 부르고 싶은 이름을 정의"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/c0f288bf993eb48901ed39a29e5e19b813ad783d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20id.png)
 > > ### ⑧ `<strong>`
+**볼드체**
+
+_"강조하고 싶을 때 사용"_
+
 > > ### ⑨ `<em>`
+**기울임꼴**
+
+_"강조하고 싶을 때 사용"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/f6f150acd0272fb2ca67a73369cce55c31cc6775/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20em,%20strong%20(1).png)
+![](https://github.com/NAEUNJI/IMG_public/blob/f6f150acd0272fb2ca67a73369cce55c31cc6775/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20em,%20strong%20(2).png)
+
+
 > > ### ⑩ `<ul>`, `<li>`
 > > ### ⑩ `<ol>`, `<li>`
 > > ### ⑫ `<img>`
