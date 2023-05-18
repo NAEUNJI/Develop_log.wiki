@@ -116,7 +116,7 @@ ex)
 ![](https://github.com/NAEUNJI/IMG_public/blob/568ec3ff41ecb64288186d0e6e71afd09073361d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ul,%20li%20(1).png)
 ![](https://github.com/NAEUNJI/IMG_public/blob/568ec3ff41ecb64288186d0e6e71afd09073361d/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20ul,%20li%20(2).png)
 
-> > ### ⑩ `<ol>`, `<li>`
+> > ### ⑪ `<ol>`, `<li>`
 **글머리 숫자**
 
 _"글머리 기호와는 다르게 순위를 매길 때 사용"_
