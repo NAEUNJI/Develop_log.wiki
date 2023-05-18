@@ -157,7 +157,7 @@ ex)
 > > ### ⑬ `<video>`
 **영상**
 
-**`<video src="영상 이름.mp4" width="너비" height="높이" controls>`**
+**`<video src="영상 파일 이름.mp4" width="너비" height="높이" controls>`**
 
   **`영상을 불러오지 못할 경우 표시할 문구`**
 
@@ -165,10 +165,10 @@ ex)
 
 _"`src` 는 영상 첨부할 때 사용"_
 
-_"`src` 는 영상 이름이나 영상 주소 모두 가능"_
+_"`src` 는 영상 파일 이름이나 영상 주소 모두 가능"_
 
 _"영상 크기는 너비와 높이로 조절 가능"_
 
 ex)
 
-![]()
+![](https://github.com/NAEUNJI/IMG_public/blob/ce8410efab0ba17b9612ee6430f3db6fa54cdbed/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20video.png)
