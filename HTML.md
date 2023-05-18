@@ -134,7 +134,7 @@ ex)
 > > ### ⑫ `<img>`
 **사진**
 
-`<img src="이미지 주소.jpg" />`
+**`<img src="이미지 주소.jpg" />`**
 
 _"`src` 는 사진 첨부할 때 사용"_
 
@@ -144,7 +144,7 @@ ex)
 
 ![](https://github.com/NAEUNJI/IMG_public/blob/c7a01db73ad86def48ac7cd871904ce56ffce18e/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20img%20src.png)
 
-`<img src="이미지 주소.jpg" alt="이미지 설명">`
+**`<img src="사진 주소.jpg" alt="사진 설명">`**
 
 _"`alt` 는 사진 위에 마우스 호버하고 설명을 볼 때 사용"_
 
@@ -155,6 +155,20 @@ ex)
 ![](https://github.com/NAEUNJI/IMG_public/blob/c7a01db73ad86def48ac7cd871904ce56ffce18e/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20img%20alt.png)
 
 > > ### ⑬ `<video>`
-`<video src="비디오 이름.mp4" width="nnn" height="nnn" controls>`
-  `비디오를 불러오지 못할 경우 표시할 문구`
-`</video>`
+**영상**
+
+**`<video src="영상 이름.mp4" width="너비" height="높이" controls>`**
+
+  **`영상을 불러오지 못할 경우 표시할 문구`**
+
+**`</video>`**
+
+_"`src` 는 영상 첨부할 때 사용"_
+
+_"`src` 는 영상 이름이나 영상 주소 모두 가능"_
+
+_"영상 크기는 너비와 높이로 조절 가능"_
+
+ex)
+
+![]()
