@@ -132,7 +132,27 @@ ex)
 
 
 > > ### ⑫ `<img>`
+**사진**
+
+`<img src="이미지 주소.jpg" />`
+
+_"`src` 는 사진 첨부할 때 사용"_
+
+_"`슬래시(/)` 는 생략 가능"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/c7a01db73ad86def48ac7cd871904ce56ffce18e/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20img%20src.png)
+
 `<img src="이미지 주소.jpg" alt="이미지 설명">`
+
+_"`alt` 는 사진 위에 마우스 호버하고 설명을 볼 때 사용"_
+
+_"시각 장애인에게 종종 소리 내어 읽기로 유용한 기능"_
+
+ex)
+
+![](https://github.com/NAEUNJI/IMG_public/blob/c7a01db73ad86def48ac7cd871904ce56ffce18e/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20img%20alt.png)
 
 > > ### ⑬ `<video>`
 `<video src="비디오 이름.mp4" width="nnn" height="nnn" controls>`
