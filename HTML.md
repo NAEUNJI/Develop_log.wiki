@@ -62,16 +62,23 @@ _"`<h6>` 이 가장 작은 것"_
 ex)
 
 ![](https://github.com/NAEUNJI/IMG_public/blob/e531db70842e8130710eb7cb866c345d4c606a34/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20h1~h6.png)
+
 > > ### ④ `<div>`
 
 **그룹화**
 
 _"영역으로 묶을 때 사용하는 것"_
 
-ex)
-
 
 > > ### ⑤ `<span>`
+**그룹화**
+
+_"영역으로 묶을 때 사용하는 것"_
+
+ex) 둘 다 그룹화지만 `<div>` 와 `<span>` 비교
+
+![](https://github.com/NAEUNJI/IMG_public/blob/4440c81a2a6b49c232d36b25f8a695999a9bd5a1/HTML%20%E1%84%90%E1%85%A2%E1%84%80%E1%85%B3%20div%2C%20span.png)
+
 > > ### ⑥ `<br>`
 **줄바꿈**
 
